@@ -1,8 +1,8 @@
 # The Printer's Defence
 
 [![make.fun bounty](https://make.fun/badge/u-gentle-badger-68-the-printer-s-defence-f464cb25.svg)](https://make.fun/bounty/u-gentle-badger-68-the-printer-s-defence-f464cb25)
-[![rank](https://make.fun/badge/cryptorecceh/u-gentle-badger-68-the-printer-s-defence-f464cb25/rank.svg)](https://make.fun/bounty/u-gentle-badger-68-the-printer-s-defence-f464cb25)
-[![reward](https://make.fun/badge/cryptorecceh/u-gentle-badger-68-the-printer-s-defence-f464cb25/reward.svg)](https://make.fun/bounty/u-gentle-badger-68-the-printer-s-defence-f464cb25)
+[![rank](https://make.fun/badge/u-gentle-badger-68-the-printer-s-defence-f464cb25/cryptorecceh/u-gentle-badger-68-the-printer-s-defence-f464cb25/rank.svg)](https://make.fun/bounty/u-gentle-badger-68-the-printer-s-defence-f464cb25)
+[![reward](https://make.fun/badge/u-gentle-badger-68-the-printer-s-defence-f464cb25/cryptorecceh/u-gentle-badger-68-the-printer-s-defence-f464cb25/reward.svg)](https://make.fun/bounty/u-gentle-badger-68-the-printer-s-defence-f464cb25)
 
 One line, spoken in the first person by the office printer itself,
 five minutes after it jammed before the big deadline. Instead of the

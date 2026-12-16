@@ -33,6 +33,12 @@ def problems(text):
     for marker in ("http://", "https://", "www."):
         if marker in lowered:
             found.append("entry contains a link")
+    if text != text.strip():
+        found.append("entry has leading or trailing white space")
+    try:
+        text.encode("utf-8")
+    except UnicodeEncodeError:
+        found.append("entry is not encodable as UTF-8")
     return found
 
 
